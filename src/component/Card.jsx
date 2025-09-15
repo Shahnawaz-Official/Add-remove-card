@@ -1,6 +1,6 @@
 function Card({ user,hendleremove,key,id }) {
   return (
-    <div className="w-40 h-full bg-gray-500 rounded-lg flex flex-col items-center p-1">
+    <div className="w-40  h-full bg-gray-500 rounded-lg flex flex-col items-center p-1">
       <div className="image w-15 h-15 rounded-full overflow-hidden">
         <img
           className="w-full h-full object-cover"
